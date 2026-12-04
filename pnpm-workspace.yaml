@@ -3,3 +3,6 @@ allowBuilds:
   sharp: true
   workerd: true
 minimumReleaseAge: 2880
+overrides:
+  # Miniflare pins a vulnerable ws release; retain the compatible security fix.
+  miniflare>ws: 8.23.1
