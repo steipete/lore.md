@@ -12,14 +12,14 @@
     "check": "pnpm lint && pnpm test"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261201.1",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "@cloudflare/workers-types": "^5.20261207.1",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2",
-    "wrangler": "^4.170.0"
+    "wrangler": "^4.171.1"
   },
   "engines": {
     "node": ">=22.13"
