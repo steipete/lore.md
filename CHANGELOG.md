@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Refresh mature Wrangler, Workers types, Vite, and formatting/lint dependencies while retaining Node 22.13, the two-day cooldown, and the patched ws override. Thanks @dependabot.
+
 - Refresh the mature Worker development tools and patch Miniflare's ws dependency to prevent unbounded automatic pong responses, retaining Node 22.13 and the two-day dependency cooldown. Thanks @dependabot.
 - Refresh Wrangler, Workers types, Vitest and formatting/lint tools; enforce the existing two-day dependency maturity policy in pnpm and Dependabot while retaining Node 22.13. Thanks @dependabot. (#22)
 
