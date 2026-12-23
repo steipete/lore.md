@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Update Workers types, Vite, oxfmt and oxlint. Pin Wrangler to 4.172.1 so the Worker still bundles on Node 22.13. Thanks @dependabot (#26).
+
 - Refresh mature Wrangler, Workers types, Vite, and formatting/lint dependencies while retaining Node 22.13, the two-day cooldown, and the patched ws override. Thanks @dependabot.
 
 - Refresh the mature Worker development tools and patch Miniflare's ws dependency to prevent unbounded automatic pong responses, retaining Node 22.13 and the two-day dependency cooldown. Thanks @dependabot.
